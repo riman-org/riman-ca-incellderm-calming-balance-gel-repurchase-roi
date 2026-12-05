@@ -869,5 +869,9 @@
       "conclusion": "Le Gel Apaisant INCELLDERM démontre une performance technique solide en matière d'absorption et de parfum, obtenant une approbation quasi universelle pour sa texture non collante (99 % Top-2-Box). Cependant, le succès commercial au Canada est entravé par une sensibilité significative aux prix et un manque de perception d'efficacité immédiate, résultant en un NPS négatif (-3,5). La disparité entre la haute confiance réglementaire (moyenne 4,12) et la faible perception premium (moyenne 3,24 pour les ingrédients dorés) suggère que les consommateurs canadiens privilégient les avantages fonctionnels vérifiés plutôt que le branding de luxe. Les stratégies futures doivent se concentrer sur la réduction de l'écart entre l'essai initial et l'adoption rituelle à long terme en tirant parti des recommandations dermatologiques et des modèles de tarification groupée traitant l'obstacle des 'résultats lents'. En alignant les communications marketing sur les forces empiriques de la formulation, spécifiquement sa compatibilité avec les hydratants hivernaux épais, RIMAN peut améliorer les taux de réachat et stabiliser sa position de marché face aux concurrents dominants comme Dr. Jart+.",
       "references": []
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
